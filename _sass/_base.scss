@@ -417,6 +417,40 @@ header .header-link {
     }
 }
 
+// Storefront photo in the contact section
+#contact .storefront {
+    max-width: 500px;
+    margin: 38px auto 0;
+
+    a {
+        display: block;
+        cursor: zoom-in;
+        border: 4px solid rgba($theme-primary, .9);
+        background: $theme-dark;
+        transition: border-color .2s ease, box-shadow .2s ease;
+
+        &:hover,
+        &:focus {
+            border-color: $theme-primary;
+            box-shadow: 0 10px 26px rgba($theme-dark, .25);
+            outline: none;
+        }
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    figcaption {
+        margin-top: 12px;
+        color: rgba($theme-dark, .7);
+        font-size: 14px;
+        line-height: 1.5;
+    }
+}
+
 // Business hours: never break a single segment mid-range,
 // and stack the segments on narrow screens
 .header-hours,

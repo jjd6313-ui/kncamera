@@ -76,7 +76,7 @@
             lbImg.removeAttribute('src');
         }
 
-        var boxes = document.querySelectorAll('.portfolio-box');
+        var boxes = document.querySelectorAll('.portfolio-box, .storefront-link');
         for (var i = 0; i < boxes.length; i++) {
             boxes[i].addEventListener('click', function (e) {
                 if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
