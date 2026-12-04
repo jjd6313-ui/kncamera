@@ -155,7 +155,8 @@ header {
     min-height: auto;
     @include background-cover;
     background-position: center;
-    background-image: url('../img/header.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)), url('../img/header.webp');
+    background-repeat: no-repeat;
     text-align: center;
     color: white;
     .header-content {
@@ -169,15 +170,27 @@ header {
                 text-transform: uppercase;
                 margin-top: 0;
                 margin-bottom: 0;
+                text-shadow: 0 2px 14px rgba(black, .85), 0 1px 3px rgba(black, .9);
             }
             hr {
                 margin: 30px auto;
             }
             p {
                 font-weight: 300;
-                color: rgba(white, .7);
+                color: rgba(white, .95);
                 font-size: 16px;
-                margin-bottom: 50px;
+                margin-bottom: 14px;
+                text-shadow: 0 1px 8px rgba(black, .9), 0 1px 2px rgba(black, .8);
+            }
+            .header-hours {
+                font-weight: 600;
+                font-size: 15px;
+                letter-spacing: .01em;
+                color: $theme-primary;
+                margin-bottom: 40px;
+                .fa {
+                    margin-right: 6px;
+                }
             }
         }
     }
@@ -199,6 +212,10 @@ header {
                     max-width: 80%;
                     margin-left: auto;
                     margin-right: auto;
+                }
+                .header-hours {
+                    font-size: 17px;
+                    margin-bottom: 40px;
                 }
             }
         }
@@ -380,6 +397,23 @@ header .header-link {
         color: white;
         text-decoration: none;
         margin-top: 10px;
+    }
+
+    .opening-hours {
+        display: inline-block;
+        margin: 0 auto 10px;
+        padding: 10px 18px;
+        border: 1px solid rgba($theme-dark, .15);
+        border-radius: 6px;
+        background: rgba($theme-dark, .03);
+        color: $theme-dark;
+        font-size: 16px;
+        line-height: 1.6;
+
+        .opening-hours-label {
+            font-weight: 700;
+            margin-right: 6px;
+        }
     }
 }
 
