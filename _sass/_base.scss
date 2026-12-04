@@ -349,3 +349,86 @@ body {
     -webkit-tap-highlight-color: $theme-dark;
 }
 
+// Header contact links
+header .header-link {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(white, .4);
+    &:hover,
+    &:focus {
+        color: $theme-primary;
+        text-decoration: none;
+    }
+}
+
+// Location info under the map
+#contact .location-info {
+    margin-top: 30px;
+
+    .fa {
+        color: $theme-primary;
+        font-size: 1em;
+        margin-right: 5px;
+    }
+
+    a {
+        color: $theme-dark;
+        text-decoration: underline;
+    }
+
+    .btn {
+        color: white;
+        text-decoration: none;
+        margin-top: 10px;
+    }
+}
+
+// Simple image lightbox for the portfolio
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2000;
+    background: rgba(black, .92);
+    padding: 24px;
+    align-items: center;
+    justify-content: center;
+
+    &.is-open {
+        display: flex;
+    }
+
+    img {
+        max-width: 100%;
+        max-height: 100%;
+        width: auto;
+        height: auto;
+        box-shadow: 0 0 30px rgba(black, .6);
+    }
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 8px;
+    right: 14px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 40px;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover,
+    &:focus {
+        color: $theme-primary;
+        outline: none;
+    }
+}
+
+body.lightbox-open {
+    overflow: hidden;
+}
+

@@ -19,7 +19,7 @@
         logoControl: false,
         mapDataControl: false,
         zoomControl: true,
-        zoom: 100
+        zoom: 16
     });
 
     var marker = new naver.maps.Marker({
@@ -31,7 +31,7 @@
         '<div class="iw_inner">',
         '   <h3>경남카메라</h3>',
         '   <p>경상남도 창원시 마산합포구 불종거리로 2-1 1층<br />',
-        '055-248-9198',
+        '<a href="tel:055-248-9198">055-248-9198</a>',
         '   </p>',
         '</div>'
     ].join('');
@@ -49,4 +49,57 @@
     });
 
     infowindow.open(map, marker);
+</script>
+
+<!-- Portfolio image lightbox -->
+<script>
+    (function () {
+        var lightbox = document.getElementById('lightbox');
+        if (!lightbox) {
+            return;
+        }
+
+        var lbImg = lightbox.querySelector('img');
+        var closeBtn = lightbox.querySelector('.lightbox-close');
+
+        function openLightbox(src, alt) {
+            lbImg.src = src;
+            lbImg.alt = alt || '';
+            lightbox.classList.add('is-open');
+            document.body.classList.add('lightbox-open');
+            closeBtn.focus();
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('is-open');
+            document.body.classList.remove('lightbox-open');
+            lbImg.removeAttribute('src');
+        }
+
+        var boxes = document.querySelectorAll('.portfolio-box');
+        for (var i = 0; i < boxes.length; i++) {
+            boxes[i].addEventListener('click', function (e) {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
+                    return;
+                }
+                var img = this.querySelector('img');
+                e.preventDefault();
+                openLightbox(this.getAttribute('href'), img ? img.alt : '');
+            });
+        }
+
+        closeBtn.addEventListener('click', closeLightbox);
+
+        lightbox.addEventListener('click', function (e) {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if ((e.key === 'Escape' || e.keyCode === 27) && lightbox.classList.contains('is-open')) {
+                closeLightbox();
+            }
+        });
+    })();
 </script>

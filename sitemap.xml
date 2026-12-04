@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kncamera.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://kncamera.com/img/og.jpg</image:loc>
+      <image:title>경남카메라 매장 내부 전경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kncamera.com/img/portfolio/1.webp</image:loc>
+      <image:title>경남카메라 매장 내부</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kncamera.com/img/portfolio/2.webp</image:loc>
+      <image:title>카메라 악세사리</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kncamera.com/img/portfolio/3.webp</image:loc>
+      <image:title>Nikon DSLR 전용장비</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kncamera.com/img/portfolio/4.webp</image:loc>
+      <image:title>작업실</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kncamera.com/img/portfolio/5.webp</image:loc>
+      <image:title>다양한 충전기/배터리/후드</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://kncamera.com/img/portfolio/6.webp</image:loc>
+      <image:title>준비된 수리 부품</image:title>
+    </image:image>
+  </url>
+</urlset>

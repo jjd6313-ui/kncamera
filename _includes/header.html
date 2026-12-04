@@ -3,8 +3,13 @@
         <div class="header-content-inner">
             <h1>경남카메라<br/>창원(마산) 카메라 A/S</h1>
             <hr>
-            <p><i class="fa fa-map-marker"> 경상남도 창원시 마산합포구 불종거리로 2-1 1층</i><br/><i class="fa fa-phone-square"> 055-248-9198</i></p>
-            <a href="#services" class="btn btn-primary btn-xl page-scroll">Find Out More</a>
+            <p>
+                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                <a class="header-link" href="{{ site.naver_map_url }}" target="_blank" rel="noopener">{{ site.address }}</a><br/>
+                <i class="fa fa-phone-square" aria-hidden="true"></i>
+                <a class="header-link" href="tel:{{ site.telephone }}">{{ site.telephone }}</a>
+            </p>
+            <a href="#services" class="btn btn-primary btn-xl page-scroll">서비스 보기</a>
         </div>
     </div>
 </header>

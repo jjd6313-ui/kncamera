@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="경남카메라">
+  <rect width="512" height="512" rx="112" fill="#ffc019"/>
+  <rect x="192" y="104" width="128" height="92" rx="18" fill="#222"/>
+  <rect x="76" y="160" width="360" height="252" rx="34" fill="#222"/>
+  <circle cx="256" cy="286" r="88" fill="#ffc019"/>
+  <circle cx="256" cy="286" r="40" fill="#222"/>
+  <circle cx="388" cy="212" r="16" fill="#ffc019"/>
+</svg>

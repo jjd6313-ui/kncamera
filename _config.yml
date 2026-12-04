@@ -1,10 +1,15 @@
 # Site settings
-title:
-email:
-description: > # this means to ignore newlines until "baseurl:"
+title: "경남카메라 - 창원(마산) 카메라 A/S"
+description: "경상남도 창원시 마산합포구 불종거리로 2-1, 37년 경력의 카메라 수리 전문점입니다. 필름카메라 수리, DSLR·디지털 카메라 수리, 카메라 부품·악세사리 판매, 택배수리를 진행합니다."
+url: "https://kncamera.com"
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "" # the base hostname & protocol for your site
 
+# Store info
+telephone: "055-248-9198"
+address: "경상남도 창원시 마산합포구 불종거리로 2-1 1층"
+naver_map_url: "https://map.naver.com/p/search/%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%B0%BD%EC%9B%90%EC%8B%9C%20%EB%A7%88%EC%82%B0%ED%95%A9%ED%8F%AC%EA%B5%AC%20%EB%B6%88%EC%A2%85%EA%B1%B0%EB%A6%AC%EB%A1%9C%202-1"
+
+email:
 twitter_username:
 github_username:
 
