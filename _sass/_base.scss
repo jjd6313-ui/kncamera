@@ -417,6 +417,32 @@ header .header-link {
     }
 }
 
+// Business hours: never break a single segment mid-range,
+// and stack the segments on narrow screens
+.header-hours,
+.opening-hours {
+    .hours-item {
+        white-space: nowrap;
+    }
+
+    .hours-break {
+        display: none;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .header-hours,
+    .opening-hours {
+        .hours-break {
+            display: inline;
+        }
+
+        .hours-sep {
+            display: none;
+        }
+    }
+}
+
 // Simple image lightbox for the portfolio
 .lightbox {
     display: none;
